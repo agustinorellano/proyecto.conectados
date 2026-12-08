@@ -1,9 +1,12 @@
 import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Reveal } from './Reveal';
+import { RollButton } from './RollButton';
 import { PILLARS } from '../data/pillars';
 
 const FEATURED_SLUGS = ['comunicacion-digital', 'desarrollo-web'];
+
+const CMS_FEATURES = ['Secciones personalizables', 'Captura de mails', 'Gestión de contenido'];
 
 export function Pillars() {
   const featured = PILLARS.filter((p) => FEATURED_SLUGS.includes(p.slug));
@@ -91,6 +94,52 @@ export function Pillars() {
               </Reveal>
             );
           })}
+        </div>
+
+        <div className="px-5 sm:px-8 lg:px-12 mt-5 sm:mt-6 lg:mt-8">
+          <Reveal delay={300}>
+            <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#0B1230] to-[#050814] p-6 sm:p-8 lg:p-10 flex flex-col sm:flex-row sm:items-center gap-6 sm:gap-8 lg:gap-12">
+              <div
+                className="absolute -right-24 -top-24 w-72 h-72 rounded-full pointer-events-none"
+                style={{ background: 'radial-gradient(circle, rgba(51,85,255,0.25) 0%, transparent 70%)' }}
+              />
+
+              <img
+                src="/cms-icon.webp"
+                alt="Ícono de Conectado CMS"
+                width={96}
+                height={96}
+                className="relative w-20 h-20 sm:w-24 sm:h-24 flex-shrink-0 shadow-[0_16px_40px_rgba(51,85,255,0.35)] rounded-[22%]"
+              />
+
+              <div className="relative flex-1 min-w-0">
+                <span className="block text-[11px] sm:text-xs font-semibold tracking-[0.16em] uppercase text-[#7C93FF] mb-2">
+                  Producto
+                </span>
+                <h3 className="text-white text-2xl sm:text-3xl font-semibold tracking-[-0.02em] leading-[1.1] mb-3">
+                  Conectado CMS
+                </h3>
+                <p className="text-white/65 text-[13px] sm:text-[15px] leading-relaxed max-w-[52ch] mb-5">
+                  Un gestor de contenido para tu página web: manejá y personalizá cada sección y
+                  recolectá los mails de tus visitantes.
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {CMS_FEATURES.map((feature) => (
+                    <span
+                      key={feature}
+                      className="text-[11px] sm:text-[12px] text-white/80 bg-white/10 border border-white/15 rounded-full px-3 py-1.5"
+                    >
+                      {feature}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="relative flex-shrink-0">
+                <RollButton text="Consultá por el CMS" href="/#contacto" variant="accent" size="lg" />
+              </div>
+            </div>
+          </Reveal>
         </div>
       </div>
     </section>
