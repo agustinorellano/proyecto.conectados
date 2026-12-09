@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="188 172 880 886" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="188" y1="1058" x2="1068" y2="172" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F000FF"/>
+      <stop offset="0.3" stop-color="#4A0FF0"/>
+      <stop offset="0.55" stop-color="#0A2BE8"/>
+      <stop offset="0.8" stop-color="#0072FF"/>
+      <stop offset="1" stop-color="#00F5FF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="640" cy="640" r="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0A1AA0" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#0A1AA0" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="tile"><rect x="188" y="172" width="880" height="886" rx="230"/></clipPath>
+    <mask id="cut" maskUnits="userSpaceOnUse" x="188" y="172" width="880" height="886">
+      <rect x="188" y="172" width="880" height="886" fill="#fff"/>
+      <path d="M740 560h290a70 70 0 0 1 70 70v110a70 70 0 0 1-70 70H900l-85 62 12-62h-3a70 70 0 0 1-84-68V630a70 70 0 0 1 70-70z" fill="#000"/>
+    </mask>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect x="188" y="172" width="880" height="886" fill="url(#bg)"/>
+    <rect x="188" y="172" width="880" height="886" fill="url(#glow)"/>
+  </g>
+  <g mask="url(#cut)" fill="none" stroke="#fff" stroke-width="56">
+    <circle cx="508" cy="607" r="176"/>
+    <circle cx="681" cy="607" r="176"/>
+  </g>
+  <path d="M770 650a60 60 0 0 1 60-60h120a60 60 0 0 1 60 60v76a60 60 0 0 1-60 60H865l-72 50 10-52a60 60 0 0 1-33-58z" fill="#fff"/>
+  <rect x="810" y="628" width="165" height="120" rx="34" fill="#0A1AA8"/>
+  <path d="M846 672h92M846 708h66" stroke="#fff" stroke-width="20" stroke-linecap="round"/>
+</svg>

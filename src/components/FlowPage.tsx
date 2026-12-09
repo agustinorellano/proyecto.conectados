@@ -142,7 +142,7 @@ function DashboardMockup() {
 
       <div className="relative flex">
         <div className="flex flex-col gap-3 p-4 border-r border-white/10">
-          <img src="/flow-icon.webp" alt="" width={32} height={32} className="w-8 h-8 rounded-[22%]" />
+          <img src="/flow-icon.svg" alt="" width={32} height={32} className="w-8 h-8 rounded-[22%]" />
           {FLOW_GROUPS.map((g, i) => {
             const Icon = g.icon;
             return (
