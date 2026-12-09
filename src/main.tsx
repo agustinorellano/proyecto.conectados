@@ -4,6 +4,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import './index.css'
 import App from './App.tsx'
 import { PillarPage } from './components/PillarPage.tsx'
+import { CmsPage } from './components/CmsPage.tsx'
 import { NotFound } from './components/NotFound.tsx'
 
 createRoot(document.getElementById('root')!).render(
@@ -12,6 +13,7 @@ createRoot(document.getElementById('root')!).render(
       <Routes>
         <Route path="/" element={<App />} />
         <Route path="/pilares/:slug" element={<PillarPage />} />
+        <Route path="/cms" element={<CmsPage />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </BrowserRouter>

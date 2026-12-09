@@ -73,6 +73,14 @@ export function CtaFooter() {
                     </Link>
                   </li>
                 ))}
+                <li>
+                  <Link
+                    to="/cms"
+                    className="text-white/60 hover:text-white text-[13.5px] transition-colors duration-300"
+                  >
+                    Conectado CMS
+                  </Link>
+                </li>
               </ul>
             </div>
 

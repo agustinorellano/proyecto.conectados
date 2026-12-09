@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 type Variant = 'dark' | 'accent' | 'outline' | 'ghost' | 'ghost-light' | 'whatsapp';
 
@@ -36,6 +37,12 @@ export function RollButton({
   const circleSize = size === 'lg' ? 'w-7 h-7 sm:w-8 sm:h-8' : 'w-6 h-6';
   const textSize = size === 'lg' ? 'text-[13px] sm:text-sm' : 'text-[13px]';
   const padding = size === 'lg' ? 'pl-5 sm:pl-6 pr-2 py-2' : 'pl-5 pr-2 py-2';
+
+  const isInternalPath = href.startsWith('/') && !href.startsWith('/#');
+  const Anchor: React.ElementType = isInternalPath ? Link : 'a';
+  const linkProps = isInternalPath
+    ? { to: href }
+    : { href, target, rel: target ? 'noopener noreferrer' : undefined };
 
   const canMagnetize = size === 'lg';
   const magneticRef = useRef<HTMLAnchorElement>(null);
@@ -88,10 +95,8 @@ export function RollButton({
   // Ghost: link de texto plano con flecha, sin píldora — para acciones secundarias/informativas
   if (variant === 'ghost') {
     return (
-      <a
-        href={href}
-        target={target}
-        rel={target ? 'noopener noreferrer' : undefined}
+      <Anchor
+        {...linkProps}
         className="group inline-flex items-center gap-3 font-medium text-gray-900"
         {...calProps}
         {...magneticHandlers}
@@ -103,17 +108,15 @@ export function RollButton({
         >
           <ArrowRight size={12} className="text-gray-900" />
         </span>
-      </a>
+      </Anchor>
     );
   }
 
   // Ghost light: como ghost, pero para usar sobre fondos oscuros
   if (variant === 'ghost-light') {
     return (
-      <a
-        href={href}
-        target={target}
-        rel={target ? 'noopener noreferrer' : undefined}
+      <Anchor
+        {...linkProps}
         className="group inline-flex items-center gap-3 font-medium text-white"
         {...calProps}
         {...magneticHandlers}
@@ -125,17 +128,15 @@ export function RollButton({
         >
           <ArrowRight size={12} className="text-white" />
         </span>
-      </a>
+      </Anchor>
     );
   }
 
   // Outline: píldora liviana con borde, sin relleno — para el nav (presente en todo momento)
   if (variant === 'outline') {
     return (
-      <a
-        href={href}
-        target={target}
-        rel={target ? 'noopener noreferrer' : undefined}
+      <Anchor
+        {...linkProps}
         className={`group inline-flex items-center gap-3 rounded-full font-medium border border-gray-300 text-gray-900 hover:border-gray-900 transition-colors duration-300 ${padding} ${textSize}`}
         {...calProps}
         {...magneticHandlers}
@@ -147,15 +148,13 @@ export function RollButton({
         >
           <ArrowRight size={13} className="text-white" />
         </span>
-      </a>
+      </Anchor>
     );
   }
 
   return (
-    <a
-      href={href}
-      target={target}
-      rel={target ? 'noopener noreferrer' : undefined}
+    <Anchor
+      {...linkProps}
       className={`group inline-flex items-center gap-3 rounded-full font-medium transition-colors duration-300 ${padding} ${textSize} ${FILLED_STYLES[variant]}`}
       {...calProps}
       {...magneticHandlers}
@@ -167,6 +166,6 @@ export function RollButton({
       >
         <ArrowRight size={size === 'lg' ? 15 : 13} className={CIRCLE_ARROW_COLOR[variant]} />
       </span>
-    </a>
+    </Anchor>
   );
 }

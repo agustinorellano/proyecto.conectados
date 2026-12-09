@@ -36,40 +36,36 @@ export function Pillars() {
           {featured.map((p, i) => {
             const Icon = p.icon;
             return (
-              <Reveal key={p.slug} delay={120 + i * 90}>
-                <Link to={`/pilares/${p.slug}`} className="group cursor-pointer block">
+              <Reveal key={p.slug} delay={120 + i * 90} className="h-full">
+                <Link to={`/pilares/${p.slug}`} className="group cursor-pointer block h-full">
                   <div
-                    className={`relative rounded-2xl overflow-hidden p-6 sm:p-8 flex flex-col ${
-                      p.cardImage ? 'bg-gray-900' : `bg-gradient-to-br ${p.gradient}`
-                    }`}
+                    className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#0B1230] to-[#050814] p-6 sm:p-8 flex flex-col h-full"
                     style={{ minHeight: 'clamp(360px, 42vw, 500px)' }}
                   >
-                    {p.cardImage ? (
-                      <>
-                        <img
-                          src={p.cardImage}
-                          alt={`Portada de ${p.title}`}
-                          className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-black/10" />
-                      </>
-                    ) : (
-                      <Icon
-                        size={200}
-                        strokeWidth={1}
-                        className="absolute -right-10 -bottom-10 text-white/10 pointer-events-none transition-transform duration-500 group-hover:scale-105 group-hover:-rotate-3"
-                      />
-                    )}
+                    <div
+                      className={`absolute w-80 h-80 rounded-full pointer-events-none transition-transform duration-700 group-hover:scale-110 ${
+                        i % 2 === 0 ? '-right-24 -top-24' : '-left-24 -bottom-24'
+                      }`}
+                      style={{ background: 'radial-gradient(circle, rgba(51,85,255,0.28) 0%, transparent 70%)' }}
+                    />
+                    <Icon
+                      size={200}
+                      strokeWidth={1}
+                      className="absolute -right-10 -bottom-10 text-[#3355FF]/15 pointer-events-none transition-transform duration-500 group-hover:scale-105 group-hover:-rotate-3"
+                    />
 
-                    <span className="relative w-12 h-12 rounded-xl bg-white/10 border border-white/15 flex items-center justify-center mb-auto">
-                      <Icon size={22} className="text-white" strokeWidth={1.6} />
+                    <span className="relative w-14 h-14 rounded-2xl bg-gradient-to-br from-[#5C7CFF] to-[#3355FF] flex items-center justify-center mb-auto shadow-[0_16px_40px_rgba(51,85,255,0.35)]">
+                      <Icon size={24} className="text-white" strokeWidth={1.6} />
                     </span>
 
                     <div className="relative">
+                      <span className="block text-[11px] sm:text-xs font-semibold tracking-[0.16em] uppercase text-[#7C93FF] mb-2">
+                        Servicio
+                      </span>
                       <h3 className="text-white text-3xl sm:text-4xl font-semibold tracking-[-0.02em] mb-3 leading-[1.08]">
                         {p.title}
                       </h3>
-                      <p className="text-white/70 text-[13px] sm:text-[15px] leading-relaxed max-w-[36ch] mb-5">
+                      <p className="text-white/65 text-[13px] sm:text-[15px] leading-relaxed max-w-[36ch] mb-5">
                         {p.cardDescription}
                       </p>
 
@@ -85,8 +81,22 @@ export function Pillars() {
                         ))}
                       </div>
 
-                      <span className="inline-flex w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white items-center justify-center transition-transform duration-300 group-hover:translate-x-1">
-                        <ArrowRight size={16} className="text-gray-900" />
+                      <span className="inline-flex items-center gap-3 rounded-full bg-[#3355FF] group-hover:bg-[#2646E0] text-white font-medium text-[13px] sm:text-sm pl-5 sm:pl-6 pr-2 py-2 transition-colors duration-300">
+                        <span className="overflow-hidden h-[20px]">
+                          <span
+                            className="flex flex-col transition-transform duration-500 group-hover:-translate-y-1/2"
+                            style={{ transitionTimingFunction: 'cubic-bezier(0.25,0.1,0.25,1)' }}
+                          >
+                            <span className="h-[20px] leading-[20px] whitespace-nowrap">{p.cta}</span>
+                            <span className="h-[20px] leading-[20px] whitespace-nowrap">{p.cta}</span>
+                          </span>
+                        </span>
+                        <span
+                          className="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-white flex items-center justify-center flex-shrink-0 transition-transform duration-500 group-hover:-rotate-45"
+                          style={{ transitionTimingFunction: 'cubic-bezier(0.25,0.1,0.25,1)' }}
+                        >
+                          <ArrowRight size={15} className="text-[#3355FF]" />
+                        </span>
                       </span>
                     </div>
                   </div>
@@ -136,7 +146,7 @@ export function Pillars() {
               </div>
 
               <div className="relative flex-shrink-0">
-                <RollButton text="Consultá por el CMS" href="/#contacto" variant="accent" size="lg" />
+                <RollButton text="Ver qué incluye" href="/cms" variant="accent" size="lg" />
               </div>
             </div>
           </Reveal>
