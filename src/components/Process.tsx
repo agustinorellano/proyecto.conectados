@@ -75,7 +75,7 @@ export function Process() {
           </p>
         </Reveal>
 
-        <div className="relative hidden lg:block" style={{ height: 460 }}>
+        <div className="relative hidden min-[1400px]:block" style={{ height: 460 }}>
           <svg viewBox="0 0 100 100" preserveAspectRatio="none" className="absolute inset-0 w-full h-full">
             <path
               d={LINE_PATH}
@@ -117,7 +117,7 @@ export function Process() {
           })}
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 lg:hidden">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 min-[1400px]:hidden">
           {STEPS.map((step, i) => {
             const Icon = step.icon;
             return (
