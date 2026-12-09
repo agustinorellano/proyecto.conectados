@@ -16,7 +16,7 @@ const PRODUCTS = [
   },
   {
     name: 'Conectado Flow',
-    icon: '/flow-icon.svg',
+    icon: '/flow-icon.webp',
     href: '/flow',
     description: 'Un CRM para tu equipo de ventas: leads, clientes, cobros y facturas en un solo lugar.',
     features: ['Leads y pipeline', 'Ventas y cobros', 'Factura electrónica'],
