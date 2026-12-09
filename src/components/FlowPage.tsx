@@ -24,7 +24,10 @@ function MiniVisual({ kind }: { kind: FlowVisual }) {
             {Array.from({ length: n }).map((_, i) => (
               <span
                 key={i}
-                className={`h-5 rounded-md bg-white border ${col === 2 ? 'border-[#3355FF]/50' : 'border-[#C9D3FF]'}`}
+                className={`h-5 rounded-md bg-white border ${
+                  col === 2 ? 'fx-bob border-[#3355FF]/50' : 'border-[#C9D3FF]'
+                }`}
+                style={{ animationDelay: `${col * 0.4}s` }}
               />
             ))}
           </div>
@@ -45,7 +48,7 @@ function MiniVisual({ kind }: { kind: FlowVisual }) {
             <span className={`h-1.5 rounded-full bg-gray-300 ${r.w}`} />
             <span
               className={`text-[10px] font-semibold rounded-full px-2 py-0.5 ${
-                r.ok ? 'bg-[#EEF2FF] text-[#2646E0]' : 'bg-gray-900 text-white'
+                r.ok ? 'bg-[#EEF2FF] text-[#2646E0]' : 'fx-pulse bg-gray-900 text-white'
               }`}
             >
               {r.ok ? 'Cobrado' : 'Pendiente'}
@@ -63,8 +66,9 @@ function MiniVisual({ kind }: { kind: FlowVisual }) {
           <span
             key={i}
             className={`rounded-lg border ${
-              i === 1 || i === 6 ? 'bg-[#3355FF] border-[#3355FF]' : 'bg-white border-[#C9D3FF]'
+              i === 1 || i === 6 ? 'fx-blink bg-[#3355FF] border-[#3355FF]' : 'bg-white border-[#C9D3FF]'
             }`}
+            style={i === 6 ? { animationDelay: '1.2s' } : undefined}
           />
         ))}
       </div>
@@ -76,7 +80,10 @@ function MiniVisual({ kind }: { kind: FlowVisual }) {
       <div className={`${base} flex items-center gap-3`} aria-hidden="true">
         <div className="grid grid-cols-5 gap-1 flex-1">
           {Array.from({ length: 15 }).map((_, i) => (
-            <span key={i} className={`h-3.5 rounded-[3px] ${i === 7 ? 'bg-[#3355FF]' : 'bg-white border border-[#C9D3FF]'}`} />
+            <span
+              key={i}
+              className={`h-3.5 rounded-[3px] ${i === 7 ? 'fx-pulse bg-[#3355FF]' : 'bg-white border border-[#C9D3FF]'}`}
+            />
           ))}
         </div>
         <div className="flex items-center gap-1.5 bg-white border border-[#C9D3FF] rounded-lg px-2 py-1.5">
@@ -97,7 +104,7 @@ function MiniVisual({ kind }: { kind: FlowVisual }) {
           </div>
           <span className="block h-1.5 w-full rounded-full bg-gray-200 mb-1" />
           <span className="block h-1.5 w-3/4 rounded-full bg-gray-200 mb-2" />
-          <span className="flex items-center gap-1 text-[10px] font-semibold text-[#2646E0]">
+          <span className="fx-pulse inline-flex items-center gap-1 text-[10px] font-semibold text-[#2646E0]">
             <Check size={10} strokeWidth={3} /> CAE
           </span>
         </div>
@@ -109,6 +116,8 @@ function MiniVisual({ kind }: { kind: FlowVisual }) {
     <div className={`${base} flex items-end`} aria-hidden="true">
       <svg viewBox="0 0 100 40" preserveAspectRatio="none" className="w-full h-full">
         <polyline
+          className="fx-draw"
+          pathLength={1}
           fill="none"
           stroke="#3355FF"
           strokeWidth="2.5"
@@ -126,7 +135,7 @@ function MiniVisual({ kind }: { kind: FlowVisual }) {
 function DashboardMockup() {
   return (
     <div
-      className="relative rounded-2xl bg-gradient-to-br from-[#0B1230] to-[#050814] shadow-[0_30px_80px_rgba(11,18,48,0.3)] overflow-hidden"
+      className="fx-float relative rounded-2xl bg-gradient-to-br from-[#0B1230] to-[#050814] shadow-[0_30px_80px_rgba(11,18,48,0.3)] overflow-hidden"
       aria-hidden="true"
     >
       <div
@@ -177,7 +186,11 @@ function DashboardMockup() {
               <div key={col} className="rounded-xl bg-white/[0.07] border border-white/10 p-2 flex flex-col gap-1.5">
                 <span className={`h-1.5 w-8 rounded-full ${col === 2 ? 'bg-[#7C93FF]' : 'bg-white/30'}`} />
                 {Array.from({ length: n }).map((_, i) => (
-                  <span key={i} className="h-5 rounded-md bg-white/10" />
+                  <span
+                    key={i}
+                    className={`h-5 rounded-md bg-white/10 ${col === 2 ? 'fx-bob' : ''}`}
+                    style={{ animationDelay: `${i * 0.3}s` }}
+                  />
                 ))}
               </div>
             ))}

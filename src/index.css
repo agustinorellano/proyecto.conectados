@@ -64,6 +64,50 @@
   }
 }
 
+/* Ambient loops for the product-page illustrations (/cms, /flow). */
+@keyframes fxFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+@keyframes fxBar {
+  0% { transform: scaleY(0.5); }
+  100% { transform: scaleY(1); }
+}
+@keyframes fxBob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+@keyframes fxPulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.12); opacity: 0.85; }
+}
+@keyframes fxBlink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.25; }
+}
+@keyframes fxType {
+  0% { transform: scaleX(0.35); }
+  60%, 100% { transform: scaleX(1); }
+}
+@keyframes fxDraw {
+  0% { stroke-dashoffset: 1; }
+  60%, 100% { stroke-dashoffset: 0; }
+}
+
+.fx-float { animation: fxFloat 6s ease-in-out infinite; }
+.fx-bar { transform-origin: bottom; animation: fxBar 2.4s ease-in-out infinite alternate; }
+.fx-bob { animation: fxBob 3s ease-in-out infinite; }
+.fx-pulse { animation: fxPulse 2s ease-in-out infinite; }
+.fx-blink { animation: fxBlink 2.4s ease-in-out infinite; }
+.fx-type { transform-origin: left; animation: fxType 3.2s ease-in-out infinite alternate; }
+.fx-draw { stroke-dasharray: 1; animation: fxDraw 4s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .fx-float, .fx-bar, .fx-bob, .fx-pulse, .fx-blink, .fx-type, .fx-draw {
+    animation: none;
+  }
+}
+
 body {
   margin: 0;
   font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;

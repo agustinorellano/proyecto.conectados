@@ -24,9 +24,9 @@ function MiniVisual({ kind }: { kind: CmsVisual }) {
             <Check size={10} strokeWidth={3} /> Publicado
           </span>
         </div>
-        <span className="block h-2 w-full rounded-full bg-gray-300 mb-2" />
-        <span className="block h-2 w-5/6 rounded-full bg-gray-300 mb-2" />
-        <span className="block h-2 w-2/3 rounded-full bg-gray-300" />
+        <span className="fx-type block h-2 w-full rounded-full bg-gray-300 mb-2" />
+        <span className="fx-type block h-2 w-5/6 rounded-full bg-gray-300 mb-2" style={{ animationDelay: '0.3s' }} />
+        <span className="fx-type block h-2 w-2/3 rounded-full bg-gray-300" style={{ animationDelay: '0.6s' }} />
       </div>
     );
   }
@@ -41,7 +41,7 @@ function MiniVisual({ kind }: { kind: CmsVisual }) {
           </div>
           <div className="flex gap-1.5">
             <span className="flex-1 h-5 rounded-md bg-gray-100 border border-gray-200" />
-            <span className="w-12 h-5 rounded-md bg-[#3355FF]" />
+            <span className="fx-pulse w-12 h-5 rounded-md bg-[#3355FF]" />
           </div>
         </div>
       </div>
@@ -54,7 +54,11 @@ function MiniVisual({ kind }: { kind: CmsVisual }) {
       <div className={`${base} flex items-center gap-4`} aria-hidden="true">
         <div className="grid grid-cols-3 gap-1 w-[72px] h-[72px] p-1.5 bg-white rounded-lg border border-[#C9D3FF] flex-shrink-0">
           {Array.from({ length: 9 }).map((_, i) => (
-            <span key={i} className={`rounded-[3px] ${on.includes(i) ? 'bg-gray-900' : 'bg-gray-200'}`} />
+            <span
+              key={i}
+              className={`rounded-[3px] ${on.includes(i) ? 'fx-blink bg-gray-900' : 'bg-gray-200'}`}
+              style={{ animationDelay: `${(i % 4) * 0.35}s` }}
+            />
           ))}
         </div>
         <div className="flex-1 flex flex-col gap-2">
@@ -72,8 +76,8 @@ function MiniVisual({ kind }: { kind: CmsVisual }) {
         {BAR_HEIGHTS.map((h, i) => (
           <span
             key={i}
-            className={`flex-1 rounded-t-md ${i === 5 ? 'bg-[#3355FF]' : 'bg-[#3355FF]/30'}`}
-            style={{ height: `${h}%` }}
+            className={`fx-bar flex-1 rounded-t-md ${i === 5 ? 'bg-[#3355FF]' : 'bg-[#3355FF]/30'}`}
+            style={{ height: `${h}%`, animationDelay: `${i * 0.2}s` }}
           />
         ))}
       </div>
@@ -86,7 +90,11 @@ function MiniVisual({ kind }: { kind: CmsVisual }) {
       <div className={`${base} flex flex-col items-center justify-center gap-3`} aria-hidden="true">
         <div className="flex -space-x-2.5">
           {people.map((c, i) => (
-            <span key={i} className={`w-9 h-9 rounded-full bg-gradient-to-br ${c} border-2 border-[#F4F6FF]`} />
+            <span
+              key={i}
+              className={`fx-bob w-9 h-9 rounded-full bg-gradient-to-br ${c} border-2 border-[#F4F6FF]`}
+              style={{ animationDelay: `${i * 0.4}s` }}
+            />
           ))}
         </div>
         <div className="flex gap-1.5">
@@ -105,7 +113,7 @@ function MiniVisual({ kind }: { kind: CmsVisual }) {
         <div key={i} className="flex items-center gap-2 bg-white border border-[#C9D3FF] rounded-lg px-2.5 py-1.5">
           <span className="relative w-6 h-6 rounded-full bg-[#EEF2FF] flex items-center justify-center flex-shrink-0">
             <Bell size={12} className="text-[#3355FF]" />
-            {i === 0 && <span className="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-[#3355FF]" />}
+            {i === 0 && <span className="fx-pulse absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-[#3355FF]" />}
           </span>
           <span className={`h-1.5 rounded-full bg-gray-300 ${i === 0 ? 'w-24' : 'w-16'}`} />
         </div>
@@ -118,7 +126,7 @@ function MiniVisual({ kind }: { kind: CmsVisual }) {
 function PanelMockup() {
   return (
     <div
-      className="relative rounded-2xl bg-gradient-to-br from-[#0B1230] to-[#050814] shadow-[0_30px_80px_rgba(11,18,48,0.3)] overflow-hidden"
+      className="fx-float relative rounded-2xl bg-gradient-to-br from-[#0B1230] to-[#050814] shadow-[0_30px_80px_rgba(11,18,48,0.3)] overflow-hidden"
       aria-hidden="true"
     >
       <div
@@ -168,8 +176,8 @@ function PanelMockup() {
               {BAR_HEIGHTS.map((h, i) => (
                 <span
                   key={i}
-                  className={`flex-1 rounded-t ${i === 5 ? 'bg-[#5C7CFF]' : 'bg-white/20'}`}
-                  style={{ height: `${h}%` }}
+                  className={`fx-bar flex-1 rounded-t ${i === 5 ? 'bg-[#5C7CFF]' : 'bg-white/20'}`}
+                  style={{ height: `${h}%`, animationDelay: `${i * 0.2}s` }}
                 />
               ))}
             </div>
@@ -180,7 +188,7 @@ function PanelMockup() {
               <Eye size={13} className="text-[#7C93FF]" />
               Vista previa en vivo
             </span>
-            <span className="text-[10px] font-semibold text-white bg-[#3355FF] rounded-full px-2.5 py-1">Publicar</span>
+            <span className="fx-pulse text-[10px] font-semibold text-white bg-[#3355FF] rounded-full px-2.5 py-1">Publicar</span>
           </div>
         </div>
       </div>
