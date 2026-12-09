@@ -43,7 +43,7 @@ export function CmsPage() {
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_0.9fr] gap-12 lg:gap-14 items-center">
             <div>
               <Reveal eager delay={80}>
-                <span className="block text-[13px] text-[#3355FF]/70 font-medium tracking-wide mb-3">
+                <span className="block text-[13px] text-[#3355FF] font-medium tracking-wide mb-3">
                   Servicios / Conectado CMS
                 </span>
                 <h1
@@ -148,7 +148,7 @@ export function CmsPage() {
                       ))}
                     </ul>
                     {group.note && (
-                      <p className="text-[12.5px] text-gray-400 leading-relaxed mt-auto pt-5">{group.note}</p>
+                      <p className="text-[12.5px] text-gray-500 leading-relaxed mt-auto pt-5">{group.note}</p>
                     )}
                   </div>
                 </Reveal>

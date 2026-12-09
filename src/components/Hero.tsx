@@ -64,7 +64,7 @@ export function Hero() {
           <path
             d={LINE_PATH}
             fill="none"
-            stroke="#315BFF"
+            stroke="#3355FF"
             strokeWidth="1"
             strokeLinecap="round"
             vectorEffect="non-scaling-stroke"
@@ -80,7 +80,7 @@ export function Hero() {
           >
             <div className="relative -translate-x-1/2 -translate-y-1/2">
               <span
-                className="absolute inset-0 -m-2 rounded-full bg-[#315BFF]/40 blur-[6px]"
+                className="absolute inset-0 -m-2 rounded-full bg-[#3355FF]/40 blur-[6px]"
                 style={reducedMotion ? undefined : { animation: `nodePulse 3.6s ease-in-out ${i * 0.4}s infinite` }}
               />
               <span className="relative block w-[6px] h-[6px] rounded-full bg-[#8FA8FF]" />
@@ -110,7 +110,7 @@ export function Hero() {
             <br />
             que las ideas
             <br />
-            <span className="text-[#315BFF]">pasen.</span>
+            <span className="text-[#3355FF]">pasen.</span>
           </h1>
         </Reveal>
 
@@ -133,14 +133,14 @@ export function Hero() {
       </div>
 
       <div className="relative z-20 flex items-end justify-between px-5 sm:px-8 lg:px-12 pb-8 sm:pb-10">
-        <p className="text-[10px] sm:text-[11px] text-[#5D6785] tracking-[0.18em] uppercase leading-relaxed">
+        <p className="text-[10px] sm:text-[11px] text-[#7A85A3] tracking-[0.18em] uppercase leading-relaxed">
           Tu proyecto,
           <br />
           nuestra conexión.
         </p>
         <div className="hidden sm:flex flex-col items-center gap-2">
-          <span className="text-[10px] text-[#5D6785] tracking-[0.25em] uppercase">Scroll</span>
-          <span className="w-px h-8 bg-gradient-to-b from-[#5D6785] to-transparent" />
+          <span className="text-[10px] text-[#7A85A3] tracking-[0.25em] uppercase">Scroll</span>
+          <span className="w-px h-8 bg-gradient-to-b from-[#7A85A3] to-transparent" />
         </div>
       </div>
     </header>

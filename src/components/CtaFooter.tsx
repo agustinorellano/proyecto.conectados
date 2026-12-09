@@ -36,7 +36,7 @@ export function CtaFooter() {
           >
             contacto@proyectoconectados.com
           </a>
-          <p className="text-white/35 text-[12.5px] max-w-sm">
+          <p className="text-white/60 text-[12.5px] max-w-sm">
             ¿Ya lanzaste tu proyecto? Sumate a{' '}
             <span className="text-white/70 font-medium">Plan Conectado</span>, nuestro soporte
             mensual continuo.
@@ -52,14 +52,14 @@ export function CtaFooter() {
                 <LogoBadge className="w-9 h-9" />
                 <span className="text-white text-[15px] font-medium">Conectado.</span>
               </div>
-              <p className="text-white/40 text-[13px] leading-relaxed max-w-[260px]">
+              <p className="text-white/55 text-[13px] leading-relaxed max-w-[260px]">
                 Agencia de desarrollo web y comunicación digital para empresas que quieren crecer
                 online, con un solo equipo detrás de cada proyecto.
               </p>
             </div>
 
             <div>
-              <span className="block text-white/40 text-[11px] font-semibold uppercase tracking-wide mb-4">
+              <span className="block text-white/55 text-[11px] font-semibold uppercase tracking-wide mb-4">
                 Servicios
               </span>
               <ul className="flex flex-col gap-2.5">
@@ -85,7 +85,7 @@ export function CtaFooter() {
             </div>
 
             <div>
-              <span className="block text-white/40 text-[11px] font-semibold uppercase tracking-wide mb-4">
+              <span className="block text-white/55 text-[11px] font-semibold uppercase tracking-wide mb-4">
                 Agencia
               </span>
               <ul className="flex flex-col gap-2.5">
@@ -118,10 +118,10 @@ export function CtaFooter() {
           </div>
 
           <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pt-6">
-            <p className="text-white/40 text-xs">
+            <p className="text-white/55 text-xs">
               © 2026 Conectado. Todos los derechos reservados.
             </p>
-            <p className="text-white/30 text-xs">Buenos Aires, Argentina</p>
+            <p className="text-white/55 text-xs">Buenos Aires, Argentina</p>
           </div>
         </div>
       </footer>

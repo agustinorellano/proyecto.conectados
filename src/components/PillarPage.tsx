@@ -68,7 +68,7 @@ export function PillarPage() {
                 </Reveal>
 
                 <Reveal eager delay={140}>
-                  <span className="block text-[13px] text-[#3355FF]/70 font-medium tracking-wide mb-3">
+                  <span className="block text-[13px] text-[#3355FF] font-medium tracking-wide mb-3">
                     Pilares / {pillar.title}
                   </span>
                   <h1
@@ -265,7 +265,7 @@ export function PillarPage() {
                       <h3 className="text-[13.5px] font-semibold text-gray-900 mb-1">
                         {step.title}
                       </h3>
-                      <p className="text-[12px] text-gray-500 leading-snug">{step.description}</p>
+                      <p className="text-[12px] text-gray-600 leading-snug">{step.description}</p>
                     </div>
                   </Reveal>
                 );

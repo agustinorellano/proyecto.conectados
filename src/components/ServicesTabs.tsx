@@ -76,7 +76,7 @@ const VISUALS: Record<string, () => ReactElement> = {
               className={`text-[10px] text-center rounded-md py-2 ${
                 filled
                   ? 'bg-[#EEF2FF] text-[#3355FF] border border-[#3355FF]/20'
-                  : 'bg-gray-50 text-gray-300 border border-gray-100'
+                  : 'bg-gray-50 text-gray-500 border border-gray-100'
               }`}
             >
               {cell}

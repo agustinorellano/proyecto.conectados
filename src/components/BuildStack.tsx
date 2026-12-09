@@ -79,19 +79,27 @@ export function BuildStack() {
         {STAGES.map((stage, i) => {
           const isActive = i === active;
           return (
-            <div
-              key={stage.key}
-              className="flex items-center gap-3 transition-opacity duration-500"
-              style={{ opacity: isActive ? 1 : 0.4 }}
-            >
+            <div key={stage.key} className="flex items-center gap-3">
               <span
                 className={`w-1.5 h-1.5 rounded-full flex-shrink-0 transition-colors duration-500 ${
                   isActive ? 'bg-[#3355FF]' : 'bg-white/30'
                 }`}
               />
               <span className="hidden sm:block w-5 h-px bg-white/20 flex-shrink-0" />
-              <span className="text-[13px] text-white whitespace-nowrap">{stage.label}</span>
-              <span className="text-[11px] text-white/40">0{i + 1}</span>
+              <span
+                className={`text-[13px] whitespace-nowrap transition-colors duration-500 ${
+                  isActive ? 'text-white' : 'text-white/60'
+                }`}
+              >
+                {stage.label}
+              </span>
+              <span
+                className={`text-[11px] transition-colors duration-500 ${
+                  isActive ? 'text-white/70' : 'text-white/50'
+                }`}
+              >
+                {`0${i + 1}`}
+              </span>
             </div>
           );
         })}
