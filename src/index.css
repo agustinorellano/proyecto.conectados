@@ -108,6 +108,16 @@
   }
 }
 
+/* Desktop scale. Everything sized in rem (Tailwind spacing, type) shrinks
+   together; Windows display scaling of 125-175% leaves short, mid-width
+   viewports where the 16px base felt oversized. */
+@media (min-width: 1024px) {
+  html { font-size: 15px; }
+}
+@media (min-width: 1024px) and (max-height: 700px) {
+  html { font-size: 13.5px; }
+}
+
 body {
   margin: 0;
   font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;

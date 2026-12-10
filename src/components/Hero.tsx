@@ -39,7 +39,7 @@ export function Hero() {
   const reducedMotion = useReducedMotion();
 
   return (
-    <header className="relative min-h-screen flex flex-col bg-[#050A17] overflow-hidden">
+    <header className="relative min-h-[100svh] flex flex-col bg-[#050A17] overflow-hidden">
       {/* Iluminación de fondo, sutil */}
       <div
         className="absolute -top-[20%] -left-[10%] w-[55vw] h-[55vw] rounded-full pointer-events-none"
@@ -100,11 +100,11 @@ export function Hero() {
         ))}
       </div>
 
-      <div className="relative z-20 flex-1 flex flex-col items-center justify-center px-5 text-center">
+      <div className="relative z-20 flex-1 flex flex-col items-center justify-center px-5 pt-24 pb-16 text-center">
         <Reveal eager>
           <h1
             className="font-medium text-[#F5F7FA] leading-[1.02] tracking-[-0.02em]"
-            style={{ fontSize: 'clamp(2.5rem, 6.2vw, 5.6rem)' }}
+            style={{ fontSize: 'clamp(2.25rem, min(6.2vw, 10.5vh), 5.6rem)' }}
           >
             Hacemos
             <br />
