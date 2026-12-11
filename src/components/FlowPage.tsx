@@ -133,76 +133,6 @@ function MiniVisual({ kind }: { kind: FlowVisual }) {
   );
 }
 
-/** Hero illustration: a stylised view of the CRM dashboard. Decorative. */
-function DashboardMockup() {
-  return (
-    <div
-      className="fx-float relative rounded-2xl bg-gradient-to-br from-[#0B1230] to-[#050814] shadow-[0_30px_80px_rgba(11,18,48,0.3)] overflow-hidden"
-      aria-hidden="true"
-    >
-      <div
-        className="absolute -right-20 -top-20 w-72 h-72 rounded-full pointer-events-none"
-        style={{ background: 'radial-gradient(circle, rgba(51,85,255,0.35) 0%, transparent 70%)' }}
-      />
-      <div className="relative flex items-center gap-1.5 px-4 py-3 border-b border-white/10">
-        <span className="w-2.5 h-2.5 rounded-full bg-white/25" />
-        <span className="w-2.5 h-2.5 rounded-full bg-white/25" />
-        <span className="w-2.5 h-2.5 rounded-full bg-white/25" />
-        <span className="ml-3 h-4 w-40 rounded-full bg-white/10" />
-      </div>
-
-      <div className="relative flex">
-        <div className="flex flex-col gap-3 p-4 border-r border-white/10">
-          <img src="/flow-icon.webp" alt="" width={32} height={32} className="w-8 h-8 rounded-[22%]" />
-          {FLOW_GROUPS.map((g, i) => {
-            const Icon = g.icon;
-            return (
-              <span
-                key={g.title}
-                className={`w-8 h-8 rounded-lg flex items-center justify-center ${
-                  i === 0 ? 'bg-[#3355FF] text-white' : 'text-white/55'
-                }`}
-              >
-                <Icon size={15} strokeWidth={1.8} />
-              </span>
-            );
-          })}
-        </div>
-
-        <div className="flex-1 p-4 sm:p-5 min-w-0">
-          <div className="grid grid-cols-3 gap-2.5 mb-4">
-            {[
-              { label: 'Ventas', value: '$4,2M' },
-              { label: 'Cobrado', value: '82%' },
-              { label: 'Leads', value: '37' },
-            ].map((s) => (
-              <div key={s.label} className="rounded-xl bg-white/[0.07] border border-white/10 p-2.5 sm:p-3">
-                <span className="block text-[11px] text-white/70">{s.label}</span>
-                <span className="block text-white text-lg sm:text-xl font-semibold tracking-tight">{s.value}</span>
-              </div>
-            ))}
-          </div>
-
-          <div className="grid grid-cols-3 gap-2.5">
-            {[3, 2, 1].map((n, col) => (
-              <div key={col} className="rounded-xl bg-white/[0.07] border border-white/10 p-2 flex flex-col gap-1.5">
-                <span className={`h-1.5 w-8 rounded-full ${col === 2 ? 'bg-[#7C93FF]' : 'bg-white/30'}`} />
-                {Array.from({ length: n }).map((_, i) => (
-                  <span
-                    key={i}
-                    className={`h-5 rounded-md bg-white/10 ${col === 2 ? 'fx-bob' : ''}`}
-                    style={{ animationDelay: `${i * 0.3}s` }}
-                  />
-                ))}
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
-    </div>
-  );
-}
-
 export function FlowPage() {
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -234,33 +164,27 @@ export function FlowPage() {
             </Link>
           </Reveal>
 
-          <div className="grid grid-cols-1 lg:grid-cols-[0.9fr_1fr] gap-12 lg:gap-14 items-center">
-            <div>
-              <Reveal eager delay={80}>
-                <span className="block text-[13px] text-[#3355FF] font-medium tracking-wide mb-3">
-                  Servicios / Conectado Flow
-                </span>
-                <h1
-                  className="font-medium text-gray-900 leading-[1.1] tracking-[-0.03em] max-w-xl"
-                  style={{ fontSize: 'clamp(1.9rem, 4.6vw, 3.4rem)' }}
-                >
-                  Del primer contacto <span className="text-[#3355FF]">hasta el cobro.</span>
-                </h1>
-                <p className="text-gray-600 text-[15px] sm:text-base leading-relaxed max-w-md mt-6">
-                  Un CRM para tu equipo de ventas: clientes, cobros y facturas en un solo lugar.
-                </p>
-              </Reveal>
+          <h1 className="sr-only">Conectado Flow: del primer contacto hasta el cobro</h1>
+          <p className="sr-only">Un CRM para tu equipo de ventas: clientes, cobros y facturas en un solo lugar.</p>
 
-              <Reveal eager delay={160} className="mt-9 flex flex-wrap items-center gap-5">
-                <RollButton text="Consultá por Flow" href="/#contacto" variant="accent" size="lg" />
-                <RollButton text="Ver qué incluye" href="#incluye" variant="ghost" size="lg" />
-              </Reveal>
-            </div>
+          <Reveal eager delay={80}>
+            <span className="block text-[13px] text-[#3355FF] font-medium tracking-wide mb-4">
+              Servicios / Conectado Flow
+            </span>
+            <img
+              src="/flow-portada.webp"
+              alt="Conectado Flow: del primer contacto hasta el cobro. Panel del CRM con ventas, cobros y avisos de nuevo lead, venta registrada y nueva reunión."
+              width={1600}
+              height={900}
+              fetchPriority="high"
+              className="w-full max-h-[min(70vh,720px)] object-cover rounded-3xl shadow-[0_30px_80px_rgba(11,18,48,0.25)]"
+            />
+          </Reveal>
 
-            <Reveal eager delay={200}>
-              <DashboardMockup />
-            </Reveal>
-          </div>
+          <Reveal eager delay={160} className="mt-9 flex flex-wrap items-center gap-5">
+            <RollButton text="Consultá por Flow" href="/#contacto" variant="accent" size="lg" />
+            <RollButton text="Ver qué incluye" href="#incluye" variant="ghost" size="lg" />
+          </Reveal>
         </div>
       </header>
 
