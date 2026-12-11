@@ -182,7 +182,7 @@ export function NotificationsDemo() {
                     </span>
                     <div className="flex-1 min-w-0">
                       <p className="text-gray-900 text-[15px] font-medium leading-snug">{n.title}</p>
-                      <p className="text-gray-600 text-[13px] truncate">{n.sub}</p>
+                      <p className="text-gray-600 text-[13px] sm:truncate">{n.sub}</p>
                     </div>
                     <button
                       type="button"

@@ -27,7 +27,7 @@ const CARDS: FloatCard[] = [
     iconBg: 'bg-emerald-500',
     title: 'Venta registrada',
     sub: '$320.000 · Hace 2 min',
-    position: '-bottom-6 -left-1 sm:-left-8',
+    position: 'bottom-16 left-0 sm:bottom-auto sm:-bottom-6 sm:-left-8',
     delay: 1.7,
     bob: 0.7,
   },
@@ -36,7 +36,7 @@ const CARDS: FloatCard[] = [
     iconBg: 'bg-gradient-to-br from-[#5C9DFF] to-[#3355FF]',
     title: 'Nueva reunión',
     sub: 'Hoy · 16:00 hs',
-    position: '-bottom-10 right-0 sm:-right-4',
+    position: 'bottom-1 right-0 sm:bottom-auto sm:-bottom-10 sm:-right-4',
     delay: 2.5,
     bob: 1.4,
   },
@@ -82,7 +82,7 @@ export function FlowHero() {
           </div>
         </div>
 
-        <div className="relative min-w-0 pt-6 pb-12 sm:pb-14">
+        <div className="relative min-w-0 pt-6 pb-24 sm:pb-14">
           <FlowDashboard />
 
           {CARDS.map((c) => {
