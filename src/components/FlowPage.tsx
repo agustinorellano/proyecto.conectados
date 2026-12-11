@@ -7,6 +7,7 @@ import { CtaFooter } from './CtaFooter';
 import { ScrollProgress } from './ScrollProgress';
 import { NotificationsDemo } from './NotificationsDemo';
 import { CostsDemo } from './CostsDemo';
+import { OrderTrackingDemo } from './OrderTrackingDemo';
 import { FlowHero } from './FlowHero';
 import { FLOW_GROUPS, FLOW_GUARANTEES, type FlowVisual } from '../data/flow';
 import { useDocumentMeta } from '../hooks/useDocumentMeta';
@@ -224,6 +225,7 @@ export function FlowPage() {
 
       <NotificationsDemo />
       <CostsDemo />
+      <OrderTrackingDemo />
 
       <section className="bg-gradient-to-br from-[#0B1230] to-[#050814] py-14 sm:py-20">
         <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
