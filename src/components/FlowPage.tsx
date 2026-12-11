@@ -2,12 +2,12 @@ import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, Check, MessageCircle } from 'lucide-react';
 import { Navbar } from './Navbar';
-import { RollButton } from './RollButton';
 import { Reveal } from './Reveal';
 import { CtaFooter } from './CtaFooter';
 import { ScrollProgress } from './ScrollProgress';
 import { NotificationsDemo } from './NotificationsDemo';
 import { CostsDemo } from './CostsDemo';
+import { FlowHero } from './FlowHero';
 import { FLOW_GROUPS, FLOW_GUARANTEES, type FlowVisual } from '../data/flow';
 import { useDocumentMeta } from '../hooks/useDocumentMeta';
 
@@ -164,27 +164,12 @@ export function FlowPage() {
             </Link>
           </Reveal>
 
-          <h1 className="sr-only">Conectado Flow: del primer contacto hasta el cobro</h1>
-          <p className="sr-only">Un CRM para tu equipo de ventas: clientes, cobros y facturas en un solo lugar.</p>
-
-          <Reveal eager delay={80}>
+          <Reveal eager>
             <span className="block text-[13px] text-[#3355FF] font-medium tracking-wide mb-4">
               Servicios / Conectado Flow
             </span>
-            <img
-              src="/flow-portada.webp"
-              alt="Conectado Flow: del primer contacto hasta el cobro. Panel del CRM con ventas, cobros y avisos de nuevo lead, venta registrada y nueva reunión."
-              width={1600}
-              height={900}
-              fetchPriority="high"
-              className="w-full max-h-[min(70vh,720px)] object-cover rounded-3xl shadow-[0_30px_80px_rgba(11,18,48,0.25)]"
-            />
           </Reveal>
-
-          <Reveal eager delay={160} className="mt-9 flex flex-wrap items-center gap-5">
-            <RollButton text="Consultá por Flow" href="/#contacto" variant="accent" size="lg" />
-            <RollButton text="Ver qué incluye" href="#incluye" variant="ghost" size="lg" />
-          </Reveal>
+          <FlowHero />
         </div>
       </header>
 
