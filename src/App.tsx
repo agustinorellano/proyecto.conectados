@@ -1,7 +1,7 @@
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { About } from './components/About';
-import { Pillars } from './components/Pillars';
+import { ServicesShowcase } from './components/ServicesShowcase';
 import { ServiceMarquee } from './components/ServiceMarquee';
 import { Process } from './components/Process';
 import { WhyUs } from './components/WhyUs';
@@ -22,7 +22,7 @@ function App() {
       <Navbar />
       <Hero />
       <About />
-      <Pillars />
+      <ServicesShowcase />
       <ServiceMarquee />
       <Process />
       <WhyUs />

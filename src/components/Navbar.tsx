@@ -1,10 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { ChevronDown, Code2, Megaphone, Menu, X, type LucideIcon } from 'lucide-react';
+import { ChevronDown, Menu, X } from 'lucide-react';
 import { LogoBadge } from './Logo';
 import { RollButton } from './RollButton';
 import { LiveClock } from './LiveClock';
 import { useScrollSpy } from '../hooks/useScrollSpy';
+import { SERVICES } from '../data/services';
+import { ServiceIcon } from './ServiceIcon';
 
 const CAL_LINK = 'contacto-conectados-hjslxl/30min';
 
@@ -15,47 +17,6 @@ const NAV_LINKS = [
   { label: 'Contacto', href: '/#contacto', id: 'contacto' },
 ];
 
-interface ServiceItem {
-  title: string;
-  desc: string;
-  href: string;
-  icon?: LucideIcon;
-  tint?: string;
-  logo?: string;
-}
-
-const SERVICES: ServiceItem[] = [
-  {
-    title: 'Marketing y comunicación',
-    desc: 'Marca, redes y contenido',
-    href: '/pilares/comunicacion-digital',
-    icon: Megaphone,
-    tint: 'bg-[#EEF2FF] text-[#3355FF]',
-  },
-  {
-    title: 'Desarrollo Web',
-    desc: 'Sitios y plataformas a medida',
-    href: '/pilares/desarrollo-web',
-    icon: Code2,
-    tint: 'bg-emerald-50 text-emerald-600',
-  },
-  { title: 'Gestor de contenido', desc: 'Conectado CMS · tu sitio, bajo tu control', href: '/cms', logo: '/cms-icon.webp' },
-  { title: 'CRM · Conectado Flow', desc: 'Leads, ventas y cobros en un lugar', href: '/flow', logo: '/flow-icon.webp' },
-];
-
-function ServiceIcon({ item, size }: { item: ServiceItem; size: number }) {
-  const Icon = item.icon;
-  return item.logo ? (
-    <img src={item.logo} alt="" width={size} height={size} className="rounded-[22%] flex-shrink-0" style={{ width: size, height: size }} />
-  ) : (
-    <span
-      className={`rounded-[22%] flex items-center justify-center flex-shrink-0 ${item.tint}`}
-      style={{ width: size, height: size }}
-    >
-      {Icon && <Icon size={size * 0.5} strokeWidth={1.9} />}
-    </span>
-  );
-}
 export function Navbar() {
   const [open, setOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
