@@ -3,6 +3,8 @@ import { Link } from 'react-router-dom';
 import { Reveal } from './Reveal';
 import { RollButton } from './RollButton';
 import { PILLARS } from '../data/pillars';
+import { Sticker } from './Sticker';
+import { MousePointerClick } from 'lucide-react';
 
 const FEATURED_SLUGS = ['comunicacion-digital', 'desarrollo-web'];
 
@@ -27,7 +29,8 @@ export function Pillars() {
   const featured = PILLARS.filter((p) => FEATURED_SLUGS.includes(p.slug));
 
   return (
-    <section id="pilares" className="bg-[#F5F5F5] pt-16 sm:pt-20 lg:pt-28 pb-16 sm:pb-20 lg:pb-28">
+    <section id="pilares" className="relative bg-[#F5F5F5] pt-16 sm:pt-20 lg:pt-28 pb-16 sm:pb-20 lg:pb-28">
+      <Sticker icon={MousePointerClick} tone="navy" rotate={4} className="right-[6%] top-[5%]">Elegí tu camino</Sticker>
       <div className="max-w-[1440px] mx-auto">
         <Reveal className="px-5 sm:px-8 lg:px-12 flex items-center gap-3 mb-6 sm:mb-8">
           <span className="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-gray-900 text-white text-[11px] sm:text-xs font-semibold flex items-center justify-center">

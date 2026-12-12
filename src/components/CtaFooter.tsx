@@ -3,11 +3,15 @@ import { RollButton } from './RollButton';
 import { LogoBadge } from './Logo';
 import { Reveal } from './Reveal';
 import { PILLARS } from '../data/pillars';
+import { Sticker } from './Sticker';
+import { Check, MessageCircle } from 'lucide-react';
 
 export function CtaFooter() {
   return (
     <>
-      <section id="contacto" className="bg-gray-900 pt-20 sm:pt-28 pb-16 sm:pb-20 text-center px-5">
+      <section id="contacto" className="relative bg-gray-900 pt-20 sm:pt-28 pb-16 sm:pb-20 text-center px-5">
+      <Sticker icon={MessageCircle} tone="glass" rotate={-6} className="left-[9%] top-[26%]">¡Charlemos!</Sticker>
+      <Sticker icon={Check} tone="blue" rotate={5} delay={1} className="right-[9%] top-[38%]">Sin compromiso</Sticker>
         <Reveal>
           <h2
             className="font-medium text-white tracking-[-0.02em] mb-4"

@@ -1,10 +1,13 @@
 import { RollButton } from './RollButton';
 import { LogoMark } from './Logo';
 import { Reveal } from './Reveal';
+import { Sticker } from './Sticker';
+import { MessageCircle } from 'lucide-react';
 
 export function WhyUs() {
   return (
-    <section className="bg-white py-20 sm:py-28 lg:py-32 overflow-hidden">
+    <section className="relative bg-white py-20 sm:py-28 lg:py-32 overflow-hidden">
+      <Sticker icon={MessageCircle} tone="white" rotate={4} className="right-[4%] top-[5%]">Hablamos tu idioma</Sticker>
       <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-8 items-center">
         <Reveal>
           <h2

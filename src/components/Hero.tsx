@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
+import { Sparkles } from 'lucide-react';
 import { RollButton } from './RollButton';
 import { Reveal } from './Reveal';
+import { Sticker, RingSticker } from './Sticker';
 
 interface Node {
   label: string;
@@ -40,6 +42,8 @@ export function Hero() {
 
   return (
     <header className="relative min-h-[100svh] flex flex-col bg-[#050A17] overflow-hidden">
+      <Sticker icon={Sparkles} tone="glass" rotate={-6} className="left-[5%] top-[66%]">Hecho a medida</Sticker>
+      <RingSticker text="WEB · CRM · MARCA · IDEAS · " tone="blue" size={104} className="right-[4%] top-[44%]" delay={1} />
       {/* Iluminación de fondo, sutil */}
       <div
         className="absolute -top-[20%] -left-[10%] w-[55vw] h-[55vw] rounded-full pointer-events-none"

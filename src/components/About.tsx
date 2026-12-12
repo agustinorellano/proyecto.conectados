@@ -1,6 +1,8 @@
 import { RollButton } from './RollButton';
 import { Reveal } from './Reveal';
 import { BuildStack } from './BuildStack';
+import { Sticker } from './Sticker';
+import { Users, Zap } from 'lucide-react';
 
 export function About() {
   return (
@@ -8,6 +10,8 @@ export function About() {
       id="estudio"
       className="relative bg-gradient-to-br from-[#0B1230] to-[#050814] py-20 sm:py-28 lg:py-32 overflow-hidden"
     >
+      <Sticker icon={Users} tone="glass" rotate={5} className="right-[5%] top-[7%]">Un solo equipo</Sticker>
+      <Sticker icon={Zap} tone="glass" rotate={-4} delay={1.2} className="left-[5%] bottom-[6%]">Sin vueltas</Sticker>
       <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 lg:gap-16 items-center">
           <Reveal>
