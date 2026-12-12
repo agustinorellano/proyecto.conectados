@@ -263,7 +263,7 @@ export function ServicesShowcase() {
         </Reveal>
 
         <Reveal delay={80}>
-          <div role="tablist" aria-label="Servicios" className="flex gap-2 overflow-x-auto pb-2 -mx-1 px-1">
+          <div role="tablist" aria-label="Servicios" className="flex gap-2 overflow-x-auto pt-2 pb-10 -mb-8 -mt-2 px-6 -mx-6">
             {SERVICES.map((s, i) => {
               const on = i === index;
               return (
@@ -289,7 +289,7 @@ export function ServicesShowcase() {
                   }}
                   className={`relative flex items-center gap-2.5 flex-shrink-0 rounded-full pl-2 pr-4 py-2 text-[13px] sm:text-sm font-medium overflow-hidden transition-all duration-300 ${
                     on
-                      ? 'bg-white text-gray-900 shadow-[0_8px_24px_rgba(11,18,48,0.1)] border border-gray-200'
+                      ? 'bg-white text-gray-900 shadow-[0_6px_18px_rgba(11,18,48,0.08)] border border-gray-200'
                       : 'text-gray-600 hover:text-gray-900 border border-transparent hover:bg-white/60'
                   }`}
                 >
