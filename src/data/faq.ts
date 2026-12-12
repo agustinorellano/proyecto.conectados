@@ -15,7 +15,7 @@ export const FAQ: FaqItem[] = [
   },
   {
     q: '¿Cuánto cuesta?',
-    a: 'Depende del alcance de cada proyecto, por eso no manejamos precios cerrados. Después de la primera charla te pasamos una propuesta a medida, con el detalle de qué incluye.',
+    a: 'Cada servicio tiene un precio de partida, que ves en la sección Servicios, y el valor final varía según el proyecto. Después de la primera charla te pasamos una propuesta a medida, con el detalle de qué incluye.',
   },
   {
     q: '¿Cuánto tarda en estar listo?',

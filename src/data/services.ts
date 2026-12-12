@@ -18,6 +18,8 @@ export interface Service {
   href: string;
   cta: string;
   icon: LucideIcon;
+  /** TODO: provisional figures, replace with the real starting prices. Always shown with 'varía según el proyecto'. */
+  priceFrom: string;
 }
 
 /** Single source for the home Services block and the navbar menu. */
@@ -34,6 +36,7 @@ export const SERVICES: Service[] = [
     href: '/pilares/comunicacion-digital',
     cta: 'Ver comunicación digital',
     icon: Megaphone,
+    priceFrom: 'USD 300 / mes',
   },
   {
     id: 'web',
@@ -47,6 +50,7 @@ export const SERVICES: Service[] = [
     href: '/pilares/desarrollo-web',
     cta: 'Ver desarrollo web',
     icon: Code2,
+    priceFrom: 'USD 900',
   },
   {
     id: 'cms',
@@ -60,6 +64,7 @@ export const SERVICES: Service[] = [
     href: '/cms',
     cta: 'Conocer Conectado CMS',
     icon: Pencil,
+    priceFrom: 'USD 40 / mes',
   },
   {
     id: 'crm',
@@ -73,5 +78,6 @@ export const SERVICES: Service[] = [
     href: '/flow',
     cta: 'Conocer Conectado Flow',
     icon: ShoppingCart,
+    priceFrom: 'USD 60 / mes',
   },
 ];

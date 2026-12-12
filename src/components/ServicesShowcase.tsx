@@ -124,9 +124,12 @@ export function ServicesShowcase() {
                 </li>
               ))}
             </ul>
+            <p className="mt-6 text-[14px] text-gray-600">
+              <span className="text-gray-900 font-semibold">Desde {active.priceFrom}</span> · varía según el proyecto
+            </p>
             <Link
               to={active.href}
-              className="group inline-flex items-center gap-3 mt-7 text-[#3355FF] hover:text-[#2646E0] text-[15px] font-semibold transition-colors"
+              className="group inline-flex items-center gap-3 mt-4 text-[#3355FF] hover:text-[#2646E0] text-[15px] font-semibold transition-colors"
             >
               {active.cta}
               <span className="w-8 h-8 rounded-full bg-[#3355FF] group-hover:bg-[#2646E0] flex items-center justify-center transition-all duration-300 group-hover:translate-x-1">

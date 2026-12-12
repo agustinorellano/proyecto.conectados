@@ -4,6 +4,7 @@ import { LogoBadge } from './Logo';
 import { Reveal } from './Reveal';
 import { PILLARS } from '../data/pillars';
 import { Sticker } from './Sticker';
+import { ContactForm } from './ContactForm';
 import { Check, MessageCircle } from 'lucide-react';
 
 export function CtaFooter() {
@@ -26,25 +27,33 @@ export function CtaFooter() {
             encajen.
           </p>
         </Reveal>
-        <Reveal delay={200} className="flex flex-col items-center gap-5">
-          <RollButton
-            text="Agendar una llamada"
-            href="https://cal.com/contacto-conectados-hjslxl/30min"
-            variant="accent"
-            size="lg"
-            calLink="contacto-conectados-hjslxl/30min"
-          />
-          <a
-            href="mailto:contacto@proyectoconectados.com"
-            className="text-white/50 hover:text-white text-[13px] transition-colors duration-300"
-          >
-            contacto@proyectoconectados.com
-          </a>
-          <p className="text-white/60 text-[12.5px] max-w-sm">
-            ¿Ya lanzaste tu proyecto? Sumate a{' '}
-            <span className="text-white/70 font-medium">Plan Conectado</span>, nuestro soporte
-            mensual continuo.
-          </p>
+        <Reveal delay={200} className="max-w-md mx-auto">
+          <ContactForm />
+          <div className="flex items-center gap-4 my-7" aria-hidden="true">
+            <span className="flex-1 h-px bg-white/15" />
+            <span className="text-white/50 text-[12px]">o si preferís</span>
+            <span className="flex-1 h-px bg-white/15" />
+          </div>
+          <div className="flex flex-col items-center gap-4">
+            <RollButton
+              text="Agendar una llamada"
+              href="https://cal.com/contacto-conectados-hjslxl/30min"
+              variant="ghost-light"
+              size="lg"
+              calLink="contacto-conectados-hjslxl/30min"
+            />
+            <a
+              href="mailto:contacto@proyectoconectados.com"
+              className="text-white/50 hover:text-white text-[13px] transition-colors duration-300"
+            >
+              contacto@proyectoconectados.com
+            </a>
+            <p className="text-white/60 text-[12.5px] max-w-sm">
+              ¿Ya lanzaste tu proyecto? Sumate a{' '}
+              <span className="text-white/70 font-medium">Plan Conectado</span>, nuestro soporte
+              mensual continuo.
+            </p>
+          </div>
         </Reveal>
       </section>
 
