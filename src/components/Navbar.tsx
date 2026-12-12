@@ -14,6 +14,7 @@ const NAV_LINKS = [
   { label: 'Cómo trabajamos', href: '/#estudio', id: 'estudio' },
   { label: 'Servicios', href: '/#pilares', id: 'pilares' },
   { label: 'Nuestro proceso', href: '/#proceso', id: 'proceso' },
+  { label: 'Preguntas frecuentes', href: '/#faq', id: 'faq' },
   { label: 'Contacto', href: '/#contacto', id: 'contacto' },
 ];
 
@@ -88,7 +89,7 @@ export function Navbar() {
           <a href="/" className="flex items-center gap-3">
             <LogoBadge />
           </a>
-          <div ref={navRef} className="relative hidden md:flex items-center gap-1">
+          <div ref={navRef} className="relative hidden lg:flex items-center gap-1">
             <span
               className="absolute top-0 bottom-0 rounded-full bg-[#3355FF] transition-all duration-[450ms] pointer-events-none"
               style={{
@@ -110,7 +111,7 @@ export function Navbar() {
                     onClick={() => setServicesOpen((v) => !v)}
                     aria-expanded={servicesOpen}
                     aria-controls="menu-servicios"
-                    className={`inline-flex items-center gap-1.5 text-sm px-4 py-2 rounded-full transition-colors duration-300 ${
+                    className={`inline-flex items-center gap-1.5 whitespace-nowrap text-sm px-3 xl:px-4 py-2 rounded-full transition-colors duration-300 ${
                       activeId === l.id
                         ? 'text-white font-medium'
                         : servicesOpen
@@ -165,7 +166,7 @@ export function Navbar() {
                   ref={(el) => {
                     linkRefs.current[l.id] = el;
                   }}
-                  className={`relative z-10 text-sm px-4 py-2 rounded-full transition-colors duration-300 ${
+                  className={`relative z-10 whitespace-nowrap text-sm px-3 xl:px-4 py-2 rounded-full transition-colors duration-300 ${
                     activeId === l.id ? 'text-white font-medium' : 'text-gray-500 hover:text-gray-900'
                   }`}
                 >
@@ -176,8 +177,8 @@ export function Navbar() {
           </div>
         </div>
 
-        <div className="hidden md:flex items-center gap-4">
-          <LiveClock />
+        <div className="hidden lg:flex items-center gap-4">
+          <span className="hidden xl:block"><LiveClock /></span>
           <RollButton
             text="Agendar una llamada"
             href={`https://cal.com/${CAL_LINK}`}
@@ -189,7 +190,7 @@ export function Navbar() {
 
         <button
           onClick={() => setOpen(true)}
-          className="md:hidden bg-gray-900 rounded-full w-10 h-10 flex items-center justify-center text-white"
+          className="lg:hidden bg-gray-900 rounded-full w-10 h-10 flex items-center justify-center text-white"
           aria-label="Menú"
         >
           <Menu size={18} />

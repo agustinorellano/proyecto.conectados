@@ -162,6 +162,15 @@
 @media (prefers-reduced-motion: reduce) {
   .svc-enter, .svc-move { animation: none; }
 }
+@keyframes heroWord {
+  from { opacity: 0; transform: translateY(0.35em); filter: blur(10px); }
+  to { opacity: 1; transform: translateY(0); filter: blur(0); }
+}
+@keyframes heroFill {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
 .fx-ring { transform-origin: 50% 8%; animation: fxRing 2.6s ease-in-out infinite; }
 .fx-wave { animation: fxWave 2.4s ease-out infinite; }
 .fx-float { animation: fxFloat 6s ease-in-out infinite; }

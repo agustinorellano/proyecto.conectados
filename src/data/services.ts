@@ -1,4 +1,4 @@
-import { Code2, Megaphone, type LucideIcon } from 'lucide-react';
+import { Code2, Megaphone, Pencil, ShoppingCart, type LucideIcon } from 'lucide-react';
 
 export type ServiceId = 'marketing' | 'web' | 'cms' | 'crm';
 
@@ -17,8 +17,7 @@ export interface Service {
   chips: string[];
   href: string;
   cta: string;
-  icon?: LucideIcon;
-  logo?: string;
+  icon: LucideIcon;
 }
 
 /** Single source for the home Services block and the navbar menu. */
@@ -60,7 +59,7 @@ export const SERVICES: Service[] = [
     chips: ['Contenido', 'Suscriptores', 'Estadísticas'],
     href: '/cms',
     cta: 'Conocer Conectado CMS',
-    logo: '/cms-icon.webp',
+    icon: Pencil,
   },
   {
     id: 'crm',
@@ -73,6 +72,6 @@ export const SERVICES: Service[] = [
     chips: ['Leads y clientes', 'Ventas y cobros', 'Facturación ARCA'],
     href: '/flow',
     cta: 'Conocer Conectado Flow',
-    logo: '/flow-icon.webp',
+    icon: ShoppingCart,
   },
 ];

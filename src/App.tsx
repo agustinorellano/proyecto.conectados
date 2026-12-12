@@ -5,6 +5,7 @@ import { ServicesShowcase } from './components/ServicesShowcase';
 import { ServiceMarquee } from './components/ServiceMarquee';
 import { Process } from './components/Process';
 import { WhyUs } from './components/WhyUs';
+import { Faq } from './components/Faq';
 import { CtaFooter } from './components/CtaFooter';
 import { ScrollProgress } from './components/ScrollProgress';
 import { useDocumentMeta } from './hooks/useDocumentMeta';
@@ -26,6 +27,7 @@ function App() {
       <ServiceMarquee />
       <Process />
       <WhyUs />
+      <Faq />
       <CtaFooter />
     </div>
   );
