@@ -1,11 +1,9 @@
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
-import { About } from './components/About';
 import { ServicesShowcase } from './components/ServicesShowcase';
-import { ServiceMarquee } from './components/ServiceMarquee';
 import { Process } from './components/Process';
-import { WhyUs } from './components/WhyUs';
 import { Faq } from './components/Faq';
+import { BlogSection } from './components/Blog';
 import { CtaFooter } from './components/CtaFooter';
 import { ScrollProgress } from './components/ScrollProgress';
 import { useDocumentMeta } from './hooks/useDocumentMeta';
@@ -22,12 +20,10 @@ function App() {
       <ScrollProgress />
       <Navbar />
       <Hero />
-      <About />
       <ServicesShowcase />
-      <ServiceMarquee />
       <Process />
-      <WhyUs />
       <Faq />
+      <BlogSection />
       <CtaFooter />
     </div>
   );

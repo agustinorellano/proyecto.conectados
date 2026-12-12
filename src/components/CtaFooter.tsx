@@ -102,12 +102,12 @@ export function CtaFooter() {
               </span>
               <ul className="flex flex-col gap-2.5">
                 <li>
-                  <a
-                    href="/#estudio"
+                  <Link
+                    to="/blog"
                     className="text-white/60 hover:text-white text-[13.5px] transition-colors duration-300"
                   >
-                    Cómo trabajamos
-                  </a>
+                    Blog
+                  </Link>
                 </li>
                 <li>
                   <a

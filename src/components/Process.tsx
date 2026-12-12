@@ -140,7 +140,7 @@ export function Process() {
     <section id="proceso" className="relative bg-gradient-to-b from-white to-[#F7F8FF] py-24 sm:py-32 lg:py-36 overflow-hidden">
       <Sticker icon={Route} tone="blue" rotate={-5} className="right-[5%] top-[6%]">Paso a paso</Sticker>
       <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
-        <Reveal className="max-w-xl mb-16 sm:mb-24">
+        <Reveal className="max-w-xl mb-10 sm:mb-12 min-[1400px]:mb-4">
           <span className="inline-flex items-center gap-2 text-xs sm:text-[13px] font-medium text-[#3355FF] tracking-wide mb-5">
             <span className="w-4 h-px bg-[#3355FF]" />
             NUESTRO ECOSISTEMA
@@ -158,7 +158,7 @@ export function Process() {
           </p>
         </Reveal>
 
-        <div className="relative hidden min-[1400px]:block" style={{ height: 460 }}>
+        <div className="relative hidden min-[1400px]:block -mt-8" style={{ height: 440 }}>
           <svg viewBox="0 0 100 100" preserveAspectRatio="none" className="absolute inset-0 w-full h-full">
             <path
               d={LINE_PATH}

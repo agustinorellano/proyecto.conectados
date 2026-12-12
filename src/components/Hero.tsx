@@ -59,7 +59,7 @@ const MESSAGES: Message[] = [
   },
 ];
 
-const DURATION_MS = 6500;
+const DURATION_MS = 3800;
 
 function useReducedMotion() {
   const [reduced, setReduced] = useState(false);

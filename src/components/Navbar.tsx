@@ -11,10 +11,10 @@ import { ServiceIcon } from './ServiceIcon';
 const CAL_LINK = 'contacto-conectados-hjslxl/30min';
 
 const NAV_LINKS = [
-  { label: 'Cómo trabajamos', href: '/#estudio', id: 'estudio' },
   { label: 'Servicios', href: '/#pilares', id: 'pilares' },
   { label: 'Nuestro proceso', href: '/#proceso', id: 'proceso' },
   { label: 'Preguntas frecuentes', href: '/#faq', id: 'faq' },
+  { label: 'Blog', href: '/#blog', id: 'blog' },
   { label: 'Contacto', href: '/#contacto', id: 'contacto' },
 ];
 
